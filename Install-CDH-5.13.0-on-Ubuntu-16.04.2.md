@@ -55,5 +55,9 @@ Hosts
 * ### Update Java Home Directory in CDH Manager
     [Cloudere doc](https://www.cloudera.com/documentation/enterprise/5-3-x/topics/cm_ig_java_home_location.html#cmig_topic_16)
 
+* ### Add host2
+
+    [Cloudera doc](https://www.cloudera.com/documentation/enterprise/5-6-x/topics/cm_mc_adding_hosts.html)
+
 
     
